@@ -1,0 +1,4 @@
+[bindings.kotlin]
+package_name = "com.latkovsky.rezka.tv.core"
+cdylib_name = "rezka_core"
+android = true
