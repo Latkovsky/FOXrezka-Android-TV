@@ -1,4 +1,20 @@
-# FOXrezka TV
+<div align="center">
+
+<img src="android/app/src/main/res/drawable-nodpi/foxrezka_logo.png" alt="Логотип FOXrezka" width="140">
+
+# FOXrezka Android TV 1.0
+
+### Кино и сериалы для Smart TV / Android TV — с управлением пультом
+
+[**⬇ Скачать FOXrezka Android TV 1.0**](https://github.com/Latkovsky/FOXrezka-Android-TV/releases/latest)
+&nbsp; · &nbsp;
+[Основное приложение для Android](https://github.com/Latkovsky/FOXrezka)
+
+![Android TV](https://img.shields.io/badge/Android-TV%208%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white)
+![Rust](https://img.shields.io/badge/Core-Rust-orange?logo=rust&logoColor=white)
+
+</div>
 
 Клиент Rezka для **Android TV / Smart TV**: каталог, поиск, профиль и встроенный видеоплеер, полностью управляемые пультом ДУ. Сделан на основе FOXrezka для Android: то же Rust-ядро и логика работы с Rezka, но интерфейс переработан под десятифутовый экран (10-foot UI).
 
@@ -32,19 +48,23 @@
 
 ## Установка
 
-Соберите APK (см. ниже) и установите на ТВ или эмулятор Android TV:
+1. [Скачайте APK последнего релиза](https://github.com/Latkovsky/FOXrezka-Android-TV/releases/latest) на флешку или телефон.
+2. Установите APK на телевизор (через «Установить из неизвестных источников», файловый менеджер на ТВ или по ADB).
+3. Приложение появится в лаунчере Android TV с баннером **FOXrezka TV**.
 
-```bash
-adb -s <серийный_номер_или_ip:5555> install -r android/app/build/outputs/apk/debug/app-debug.apk
-```
-
-На телевизоре может потребоваться разрешить установку приложений из неизвестных источников. После установки FOXrezka TV появится в лаунчере Android TV с баннером.
-
-Для подключения по Wi-Fi:
+Через ADB по Wi-Fi:
 
 ```bash
 adb connect <ip_телевизора>:5555
+adb -s <ip_телевизора>:5555 install -r FOXrezka-Android-TV.apk
 ```
+
+Или соберите APK из исходников (см. ниже) и установите `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+### Проверено на
+
+- Телевизор Vekta LD-32SR4850BS (Android TV 11, 1280×720, `armeabi-v7a`) — вход, каталог, постеры, описание, воспроизведение 1080p, «Продолжить просмотр».
+- Эмулятор Android TV 14 (1920×1080, `x86`) — навигация D-pad, диалоги, экранная клавиатура, плеер с меню.
 
 ## Сборка
 

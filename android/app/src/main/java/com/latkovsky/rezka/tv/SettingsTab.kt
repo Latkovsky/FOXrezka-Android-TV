@@ -48,11 +48,11 @@ internal fun SettingsTab(
     fun openRepository() {
         runCatching {
             context.startActivity(
-                Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Latkovsky/FOXrezka"))
+                Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Latkovsky/FOXrezka-Android-TV"))
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
             )
         }.onFailure {
-            showMessage("Не удалось открыть ссылку", "На этом устройстве нет браузера. Адрес: github.com/Latkovsky/FOXrezka")
+            showMessage("Не удалось открыть ссылку", "На этом устройстве нет браузера. Адрес: github.com/Latkovsky/FOXrezka-Android-TV")
         }
     }
 
@@ -121,13 +121,13 @@ internal fun SettingsTab(
             ) {
                 Column(Modifier.weight(1f)) {
                     Text(
-                        "Репозиторий FOXrezka на GitHub",
+                        "Репозиторий FOXrezka Android TV",
                         color = TextPrimary,
                         style = MaterialTheme.typography.bodyLarge,
                         fontWeight = FontWeight.Medium,
                     )
                     Text(
-                        "github.com/Latkovsky/FOXrezka",
+                        "github.com/Latkovsky/FOXrezka-Android-TV",
                         color = TextDim,
                         style = MaterialTheme.typography.bodySmall,
                     )
